@@ -22,3 +22,8 @@ References:
 - [SplitView Control](https://docs.microsoft.com/en-us/windows/uwp/design/controls-and-patterns/split-view)   
 - [SplitView Control Chinese docs](http://lib.csdn.net/article/csharp/32756)
 - [RelativePanel Chinese docs](https://www.jianshu.com/p/338d9046a872)
+
+
+# 2018-03-09 
+1. Add Song.cs file in Models, include basic information of MP3 file.
+2. Name is MP3 file name, Title is MP3 song name, Title属性是从MP3文件中读取出来的，可能不存在或者为“ ”， 所以当_name 不为空切不为“ ”，去除_name中的后缀名，然后return, 否则return "No name Music"
