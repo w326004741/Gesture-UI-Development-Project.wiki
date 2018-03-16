@@ -30,3 +30,7 @@ References:
 
 # 2018-03-13
 1. StackPanel是一个容器：StackPanel作为我们所有按钮的容器
+
+# 2018-03-16 
+1. Installed MyoSDK 2.1.0 in Solution Project References
+2. Myo UWP tutorial: https://elbruno.com/2016/08/02/myo-windows-10-uwp-apps-myo-and-visual-studio-2015/
