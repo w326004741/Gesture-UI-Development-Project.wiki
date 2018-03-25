@@ -2,6 +2,9 @@
 #### There are several things you must do before coding:
 1. [Download & Install Myo SDK ](https://developer.thalmic.com/downloads)
 2. Add **MyoSDK** package in your UWP Project. (Right click on the **Reference** in the project -> **Manage NuGet Packages** -> Choose **Browse** -> Enter **Myo SDK** in the search field -> Click **Install** )
+3. Download [Myo Global Media Keys Control](https://market.myo.com/app/54eb721ee4b07a1270f42ca2/global-media-keys-control), then **Add** to Myo **Application Manager**. (Only Control Media). 
+4. Global Media Keys Control Use Details - https://support.getmyo.com/hc/en-us/articles/205719915-Controlling-media-on-your-computer-with-Myo
+
 *****
 #### If you completed the above thing, OK, Let' Go! 💯 
 
